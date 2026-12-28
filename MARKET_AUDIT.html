@@ -45,6 +45,7 @@
   .meta { margin-top: 20px; font-size: 13px; color: rgba(255,255,255,0.8); }
   .meta span { display: inline-block; margin-right: 16px; border-right: 1px solid rgba(255,255,255,0.4); padding-right: 16px; }
   .meta span:last-child { border: none; margin-right: 0; padding-right: 0; }
+  .meta a { color: #ffd9b0; }
 
   h2 { font-family: "Playfair Display", Georgia, serif; font-size: 26px; margin: 48px 0 20px; color: var(--ink); letter-spacing: -0.01em; }
   h2 .num { display: inline-block; background: var(--saffron); color: #fff; border-radius: 6px; padding: 2px 10px; font-size: 14px; margin-right: 10px; font-weight: 700; }
@@ -69,21 +70,28 @@
 
 <div class="wrap">
   <header class="audit-hero">
-    <span class="kicker">Market Positioning & SEO Audit</span>
+    <span class="kicker">Market Positioning &amp; SEO Audit</span>
     <h1>Ideal Beach Resort</h1>
     <div class="sub">Beachfront heritage escape on the Mahabalipuram–Covelong ECR corridor — editorial repositioning, search visibility, and conversion audit.</div>
     <div class="meta">
       <span>Property: Ideal Beach Resort</span>
       <span>Location: Mahabalipuram, Tamil Nadu</span>
-      <span>Tier: Mid-to-upscale ($$–$$$)</span>
-      <span>Status: Editorial concept</span>
+      <span>Checked 26 Dec 2026</span>
+      <span>Measured 28 Dec 2026</span>
+      <span>Status: Independent design proposal</span>
+    </div>
+    <div class="meta">
+      <span>Method: <a href="https://github.com/Viz-07/india-hotel-remakes/blob/cloud-redesign/docs/research/audit-methodology.md">audit methodology</a></span>
+      <span>Raw data: <a href="https://github.com/Viz-07/india-hotel-remakes/blob/cloud-redesign/docs/research/site-audits-2026-12-28/official/idealbeach.json">desktop JSON</a></span>
+      <span><a href="https://github.com/Viz-07/india-hotel-remakes/blob/cloud-redesign/docs/research/site-audits-2026-12-28/official/idealbeach-mobile.json">phone JSON</a></span>
     </div>
   </header>
 
   <section>
     <h2><span class="num">01</span>Executive Summary</h2>
     <p>Ideal Beach Resort sits on the Covelong–Mahabalipuram stretch of the East Coast Road, a heritage tourism corridor anchored by the UNESCO-listed Shore Temple and Pancha Rathas. The property blends beachfront leisure with cultural tourism — a dual positioning that its current digital presence under-exploits.</p>
-    <p>The editorial rebuild treats the resort as a "heritage beach escape": GSAP/Lenis-driven scroll motion, split-text reveals, and theme-aware header inking. On top of that motion layer, this audit adds the SEO and market-positioning work the property needs to capture domestic leisure, wedding, and conference traffic.</p>
+    <p>Its public digital presence is unusually thin. The Mahabalipuram index page loads 3.1 MB of mostly pictures, shows about 48 words of visible text, has an empty main heading, no search description, no canonical address and four oversized pictures (the largest about 1 MB). It links "Book Now" to a Swiftbook engine and gives four phone numbers and an email address, but the index itself does not present rooms, dining, packages or policies. The result is a weak direct funnel that gives traffic and rate control to intermediaries.</p>
+    <p>The editorial rebuild treats the resort as a "heritage beach escape": shared GSAP/Lenis scroll motion, split-text reveals, and theme-aware header inking, plus the SEO and positioning work below.</p>
   </section>
 
   <section>
@@ -94,47 +102,56 @@
         <tr><td><strong>Primary segment</strong></td><td>Domestic leisure families, Chennai weekenders, heritage/culture tourists</td></tr>
         <tr><td><strong>Secondary segment</strong></td><td>Destination weddings, MICE, NRIs visiting Chennai</td></tr>
         <tr><td><strong>Price tier</strong></td><td>Mid-to-upscale ($$–$$$)</td></tr>
-        <tr><td><strong>Differentiator</strong></td><td>Beachfront + heritage proximity (5 km from Shore Temple); ECR drive from Chennai (~55 km)</td></tr>
-        <tr><td><strong>Competitive set</strong></td><td>ECR resort cluster, Fisherman's Cove, Pondicherry beach resorts, Chennai city hotels for MICE overflow</td></tr>
-        <tr><td><strong>Weakness vs. comp set</strong></td><td>Weak organic search footprint; no heritage-tourism content; wedding and MICE pages not indexed</td></tr>
-        <tr><td><strong>Opportunity</strong></td><td>Own "beach + heritage" Chennai weekend escape; capture Shore Temple day-tripper overflow; target Chennai corporate MICE</td></tr>
+        <tr><td><strong>Differentiator</strong></td><td>Beachfront + heritage proximity (about 5 km from Shore Temple); ECR drive from Chennai (about 55 km)</td></tr>
+        <tr><td><strong>Competitive set</strong></td><td>Chariot Beach Resort (Mahabalipuram); Radisson Blu Resort Temple Bay (Mahabalipuram); Grande Bay Resort &amp; Spa (Mahabalipuram). Named for context only — no competitor website was audited and no competitor metric is claimed.</td></tr>
+        <tr><td><strong>Weakness vs. comp set</strong></td><td>Thin official index (48 words, 3.1 MB, empty H1, no search description or canonical); no room, dining, package or policy content on the page observed; phone/email-heavy booking route</td></tr>
+        <tr><td><strong>Opportunity</strong></td><td>Own "beach + heritage" Chennai weekend escape; capture Shore Temple day-tripper overflow; build direct packages and enquiry paths for weddings and Chennai corporate MICE (hypothesis — no search-volume data was collected)</td></tr>
       </tbody>
     </table>
   </section>
 
   <section>
-    <h2><span class="num">03</span>SEO Audit</h2>
+    <h2><span class="num">03</span>Website Audit (28 December 2026)</h2>
+    <p>Home page measured once per device in Chrome with an empty cache: desktop 1440 px wide, phone 390 px wide emulating an Android phone. Lab snapshot, not field data.</p>
     <table>
-      <thead><tr><th>Element</th><th>Status</th><th>Recommendation</th></tr></thead>
+      <thead><tr><th>Element</th><th>Finding</th><th>Recommendation</th></tr></thead>
       <tbody>
-        <tr><td>Title tags</td><td>Generic or missing</td><td>Unique titles: "Beach Resort Near Shore Temple Mahabalipuram"</td></tr>
-        <tr><td>Meta descriptions</td><td>Thin</td><td>150–160 char, location + amenity focused</td></tr>
-        <tr><td>H1 hierarchy</td><td>Inconsistent</td><td>One keyword-first H1 per page</td></tr>
-        <tr><td>Image alt text</td><td>Missing/generic</td><td>Describe beach, cottage, temple proximity</td></tr>
-        <tr><td>URL structure</td><td>Numeric / not semantic</td><td>/cottages/sea-view-cottage instead of /rooms/12</td></tr>
-        <tr><td>Schema.org</td><td>None</td><td>Add Hotel, LodgingBusiness, Offer, Event, BreadcrumbList</td></tr>
-        <tr><td>Heritage blog</td><td>None</td><td>Mahabalipuram temples, ECR weekend-trip long-tail</td></tr>
+        <tr><td>Title tag</td><td>"Welcome to Ideal Resort Mahabalipuram | Index" (45 characters) — generic, no benefit or location phrase beyond the name</td><td>Rewrite around "Beach Resort near Shore Temple Mahabalipuram"</td></tr>
+        <tr><td>Meta description</td><td>Missing (0 characters)</td><td>150–160 characters, location + beach/heritage + call to action</td></tr>
+        <tr><td>Canonical address</td><td>Missing</td><td>Self-referencing canonical on every page</td></tr>
+        <tr><td>Social cards</td><td>None (no Open Graph or Twitter tags)</td><td>Add title, description and image for shared links</td></tr>
+        <tr><td>H1 hierarchy</td><td>One H1 element but its text is empty; 0 H2 and 1 H3</td><td>One readable, keyword-first H1; proper H2 sections for rooms, dining, heritage</td></tr>
+        <tr><td>Phone display</td><td>Asks phones to disable pinch-zoom ("maximum-scale=1.0, user-scalable=no")</td><td>Allow zoom</td></tr>
+        <tr><td>Image alt text</td><td>4 pictures; 3 have no alt attribute and all 4 have no descriptive alt text</td><td>Describe beach, cottage, temple proximity</td></tr>
+        <tr><td>Image loading &amp; size</td><td>None load on scroll and none give width/height. Largest files: chess-board.jpg 1,017 KB, _M1A6391_-_Copy_59.jpg 737 KB, 093_M1A6281.jpg 525 KB</td><td>Convert to WebP/AVIF, resize, lazy-load below-fold pictures, add dimensions</td></tr>
+        <tr><td>Page weight &amp; speed</td><td>3,102 KB desktop / 3,093 KB phone in 37 requests. FCP 1.2 s desktop / 1.9 s phone; LCP 1.6 s / 2.0 s (the header); layout shift 0.18 desktop / 0 phone; main-thread blocking 105 ms / 88 ms</td><td>Cutting the three large JPEGs removes most of the weight; fixing image dimensions reduces desktop shift</td></tr>
+        <tr><td>Outside services</td><td>9 hosts, including panel.coderiumnow.com (2 requests), smtpjs.com and privnews.com, plus Google Fonts, Tag Manager, Analytics, DoubleClick, jQuery CDN</td><td>Confirm the unusual hosts are intended before relying on the page</td></tr>
+        <tr><td>Structured data</td><td>None</td><td>Add Hotel, LodgingBusiness, Offer, Event, BreadcrumbList</td></tr>
+        <tr><td>Visible content</td><td>48 words desktop / 35 phone; index shows no room inventory, rates, packages or policies</td><td>Publish real rooms, inclusions, policies, dining and transport content; add heritage journal and weddings/MICE pages</td></tr>
+        <tr><td>Conversion path</td><td>"Book Now" (2 labels) points to Swiftbook. Phone view exposes 4 phone links, 1 email link (reservation@idealresort.com) and a Facebook link; no WhatsApp link and no enquiry form</td><td>Make direct benefits explicit; add an enquiry form or WhatsApp path; keep phone/email as fallback</td></tr>
+        <tr><td>Scripts &amp; errors</td><td>Weather script fails on both widths ("Cannot read properties of null (reading 'data')" at getWeatherData). No sideways scrolling</td><td>Fix or remove the weather widget</td></tr>
+        <tr><td>Reviews</td><td>MakeMyTrip, Booking.com and Tripadvisor pages were identified but dynamic or protected; no defensible current score/count was captured</td><td>Establish a review baseline and response routine</td></tr>
       </tbody>
     </table>
     <div class="card">
-      <h3>Content gaps</h3>
+      <h3>Content gaps on the index observed</h3>
       <ul class="rec-list">
-        <li>No heritage/culture blog → misses "Mahabalipuram temples", "Shore Temple visit", "ECR weekend trip"</li>
-        <li>No dedicated weddings landing page</li>
-        <li>No MICE/conference page → misses Chennai corporate overflow</li>
-        <li>Cottage pages lack square footage, sea-view vs garden-view detail, cancellation policy</li>
+        <li>No heritage/culture content on the index → misses "Mahabalipuram temples", "Shore Temple visit", "ECR weekend trip" intent (other pages, if any, were not exposed from the index)</li>
+        <li>No wedding landing content or enquiry route linked from the index</li>
+        <li>No conference/MICE content linked from the index</li>
+        <li>No room detail: square footage, sea-view vs garden-view, amenities, cancellation policy</li>
       </ul>
     </div>
   </section>
 
   <section>
-    <h2><span class="num">04</span>Conversion & UX Recommendations</h2>
+    <h2><span class="num">04</span>Conversion &amp; UX Recommendations</h2>
     <ul class="rec-list">
       <li><strong>Hero booking overlay</strong> — check-in/check-out/guests directly on the hero, linking to the booking engine.</li>
       <li><strong>Sticky booking dock</strong> — always-visible date picker on mobile and desktop.</li>
-      <li><strong>Cottage comparison</strong> — sea view vs garden view vs pool cottage, side by side.</li>
-      <li><strong>Heritage itinerary widget</strong> — "48 hours in Mahabalipuram" to position the resort as the base.</li>
-      <li><strong>WhatsApp enquiry</strong> — pre-filled with dates and room preference; high intent for Indian travelers.</li>
+      <li><strong>Room comparison</strong> — sea view vs garden view vs pool cottage, side by side with sizes and inclusions.</li>
+      <li><strong>Heritage itinerary</strong> — "48 hours in Mahabalipuram" to position the resort as the base.</li>
+      <li><strong>WhatsApp enquiry</strong> — pre-filled with dates and room preference; high intent for Indian travellers.</li>
       <li><strong>Reduced-motion fallback</strong> — static version for <code>prefers-reduced-motion</code> users.</li>
     </ul>
   </section>
@@ -152,30 +169,48 @@
       </div>
       <div class="card">
         <h3>Split-text reveals</h3>
-        <p>Headings animate character-by-character as sections enter the viewport.</p>
+        <p>Headings animate as sections enter the viewport.</p>
       </div>
       <div class="card">
-        <h3>SSR via TanStack Start + Nitro</h3>
-        <p>Fast first paint; deployable to Render as a Node web service.</p>
+        <h3>SSR via TanStack Start</h3>
+        <p>Server-rendered first paint; deployable to Render as a Node web service. Concept is <code>noindex, nofollow</code> while a proposal.</p>
       </div>
     </div>
   </section>
 
   <section>
-    <h2><span class="num">06</span>Recommended Next Steps</h2>
-    <ol class="rec-list">
-      <li>Deploy concept on Render (Node web service, <code>node .output/server/index.mjs</code>).</li>
-      <li>Connect Google Search Console + GA4; submit sitemap.</li>
-      <li>Publish heritage-focused journal content (Shore Temple, Pancha Rathas, Covelong beach).</li>
-      <li>Build dedicated Weddings and MICE landing pages with enquiry forms.</li>
-      <li>Add Hotel/LodgingBusiness + Offer schema to cottage pages.</li>
-      <li>Compress hero imagery to WebP; preload LCP image.</li>
-      <li>Add WhatsApp + email enquiry endpoints to the cottage booking flow.</li>
-    </ol>
+    <h2><span class="num">06</span>Three Comparable Hotels</h2>
+    <p>Chosen on 28 December 2026 for location and segment overlap. Named for context only; no competitor website was audited and no competitor metric is claimed.</p>
+    <table>
+      <thead><tr><th>Hotel</th><th>Where</th><th>Why it is comparable</th></tr></thead>
+      <tbody>
+        <tr><td>Chariot Beach Resort</td><td>Mahabalipuram</td><td>Beachfront resort on the same ECR/Mahabalipuram heritage corridor.</td></tr>
+        <tr><td>Radisson Blu Resort Temple Bay</td><td>Mahabalipuram</td><td>Established beachfront resort near the monuments competing for leisure, wedding and MICE demand.</td></tr>
+        <tr><td>Grande Bay Resort &amp; Spa</td><td>Mahabalipuram</td><td>Upscale ECR resort with heritage-tourism and wedding positioning.</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2><span class="num">07</span>Recommended Next Steps, Scored</h2>
+    <p>Impact (1–5) is the expected effect on discovery, conversion or trust; effort (1–5) runs from today's content edit (1) to a vendor-led build (5). Score = Impact × (6 − Effort): 20–25 do first (30 days), 12–19 schedule (30–90 days), 11 or less later.</p>
+    <table>
+      <thead><tr><th>Action</th><th>Impact</th><th>Effort</th><th>Score</th></tr></thead>
+      <tbody>
+        <tr><td>Rewrite the generic title, add a meta description, a text H1 and a canonical address; remove the zoom block</td><td>4</td><td>1</td><td>20 — do first</td></tr>
+        <tr><td>Recompress the three 0.5–1 MB pictures to WebP and drop the animated GIF preloader</td><td>5</td><td>2</td><td>20 — do first</td></tr>
+        <tr><td>Build real room, dining, package and policy content (the index shows about 48 words)</td><td>5</td><td>3</td><td>15 — schedule</td></tr>
+        <tr><td>Add descriptive alt text, picture dimensions, load-on-scroll, Hotel/LodgingBusiness structured data and social cards</td><td>3</td><td>2</td><td>12 — schedule</td></tr>
+        <tr><td>Make the direct-booking benefit explicit (inclusions, direct benefits) and add an enquiry form or WhatsApp path</td><td>4</td><td>3</td><td>12 — schedule</td></tr>
+        <tr><td>Publish Mahabalipuram heritage/beach content plus wedding and MICE pages</td><td>4</td><td>3</td><td>12 — schedule</td></tr>
+        <tr><td>Fix the weather script error and confirm smtpjs.com and privnews.com are intended</td><td>2</td><td>2</td><td>8 — later</td></tr>
+        <tr><td>Establish a review baseline and response routine</td><td>3</td><td>3</td><td>9 — later</td></tr>
+      </tbody>
+    </table>
   </section>
 
   <div class="footer-note">
-    This is an independent editorial concept, not the official Ideal Beach Resort website. All photography and brand assets belong to Ideal Beach Resort. Prepared November 2026.
+    This is an independent design proposal, not the official Ideal Beach Resort website. All photography and brand assets belong to Ideal Beach Resort. Research 26 December 2026; speed and page checks measured 28 December 2026. Shared definitions and limits: docs/research/audit-methodology.md. Raw measurements: docs/research/site-audits-2026-12-28/official/idealbeach.json and idealbeach-mobile.json.
   </div>
 </div>
 
